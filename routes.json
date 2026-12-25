@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Home",
+    "path": "/index.html"
+  },
+  {
+    "title": "Explore",
+    "path": "/explore.html"
+  },
+  {
+    "title": "Cinema",
+    "path": "/cinema.html"
+  },
+  {
+    "title": "My List",
+    "path": "/my-list.html"
+  },
+  {
+    "title": "Profile",
+    "path": "/profile.html"
+  },
+  {
+    "title": "Login",
+    "path": "/login.html"
+  },
+  {
+    "title": "Register",
+    "path": "/register.html"
+  },
+  {
+    "title": "Movie Details",
+    "path": "/movie-details.html"
+  },
+  {
+    "title": "Player",
+    "path": "/player.html"
+  },
+  {
+    "title": "Search",
+    "path": "/search.html"
+  },
+  {
+    "title": "Subscription",
+    "path": "/subscription.html"
+  },
+  {
+    "title": "Settings",
+    "path": "/settings.html"
+  },
+  {
+    "title": "Help",
+    "path": "/help.html"
+  },
+  {
+    "title": "About",
+    "path": "/about.html"
+  }
+]

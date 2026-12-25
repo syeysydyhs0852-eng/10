@@ -1,0 +1,5 @@
+// Minimal Node.js static server for ZOLLY Movies. Uses only Node built-ins.
+const http=require('http'),fs=require('fs'),path=require('path');
+const root=__dirname,port=Number(process.env.PORT||8785);
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml','.css':'text/css'};
+http.createServer((req,res)=>{let pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(pathname==='/')pathname='/index.html';let file=path.join(root,pathname);if(!file.startsWith(root)){res.writeHead(403);return res.end('Forbidden');}fs.stat(file,(err,st)=>{if(err||!st.isFile()){res.writeHead(404,{'Content-Type':'text/plain'});return res.end('Not found');}res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin'});fs.createReadStream(file).pipe(res);});}).listen(port,()=>console.log('ZOLLY Movies running at http://localhost:'+port));

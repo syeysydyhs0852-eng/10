@@ -1,0 +1,2 @@
+// Shared formatting helpers.
+window.ZollyFormat={money:value=>new Intl.NumberFormat('en-NG',{style:'currency',currency:'NGN',maximumFractionDigits:0}).format(Number(value)||0),date:value=>new Intl.DateTimeFormat().format(new Date(value))};

@@ -1,0 +1,13 @@
+{
+  "name": "ZOLLY Movies",
+  "slug": "zolly",
+  "apiBase": "http://localhost:8787",
+  "technology": [
+    "HTML5",
+    "CSS3 embedded in HTML",
+    "JavaScript",
+    "JSON",
+    "PWA"
+  ],
+  "launch": "node server.js"
+}
